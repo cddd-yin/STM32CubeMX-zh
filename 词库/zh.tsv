@@ -427,3 +427,127 @@ Only Non Secure	仅非安全区
 Dual Core Boot Mode	双核启动模式
 Boot Path Selection	启动路径选择
 Debug Authentication	调试认证
+
+# --- 视图 / 引脚 / 外设 / 工程管理 / 串口与更新扩展（精选高频界面项）---
+Show or hide the filter panel	显示或隐藏筛选面板
+Enable Auto Refresh	启用自动刷新
+Auto Refresh	自动刷新
+Auto Refresh ON	自动刷新：开
+Auto Refresh OFF	自动刷新：关
+Data Refresh	数据刷新
+Redo Mode and pinout	重做模式与引脚分配
+Undo Mode and pinout	撤销模式与引脚分配
+Reset Clock Configuration	重置时钟配置
+Reset Configuration	重置配置
+Reset View	重置视图
+Reset Zoom	重置缩放
+Reset To Default Color	恢复默认颜色
+Reset Step Settings	重置步骤设置
+Zooming In	放大
+Zooming Out	缩小
+Rotate 90	旋转 90°
+Flip Horizontal	水平翻转
+Flip Vertical	垂直翻转
+Top view	顶视图
+Bottom view	底视图
+Pinout view	引脚视图
+System view	系统视图
+Power Domain view	电源域视图
+Show power domain	显示电源域
+Pinout View Colors	引脚视图颜色
+Show View	显示视图
+No Filter	无筛选
+Save Search	保存搜索
+Clear Search Text	清除搜索文本
+Peripheral List	外设列表
+Interrupt Table	中断表
+Enabled interrupt Table	已启用中断表
+Mode and Configuration	模式与配置
+General Settings	常规设置
+Configuration Settings	配置设置
+System Configuration	系统配置
+System Mode	系统模式
+System Properties	系统属性
+Configurable Parameters	可配置参数
+No Configuration	无配置
+Nothing is configured	尚未配置任何项
+Parameter name	参数名称
+Function Name	函数名
+HAL Settings	HAL 设置
+Register CallBack	注册回调
+Enable Full Assert	启用完整断言
+Compiler Optimizations	编译器优化
+Memory Size	内存大小
+Time unit	时间单位
+Hex format	十六进制格式
+Low Power	低功耗
+MCU Power Mode	MCU 功耗模式
+Output Power	输出功率
+Clock Tree Configuration	时钟树配置
+Code Generation Configuration	代码生成配置
+Software Project	软件工程
+Settings for software Project	软件工程设置
+New Project from a Board	从开发板新建工程
+New Project from File menu	从文件菜单新建工程
+Select an MCU from the list	从列表中选择 MCU
+Select an import project	选择要导入的工程
+Import MX Settings	导入 MX 设置
+Manual Import	手动导入
+Manual Check	手动检查
+Check Connection	检查连接
+Check Firmware & Software	检查固件与软件
+Check Software	检查软件
+Check Update Manager	检查更新管理器
+Error during Check Update	检查更新时出错
+Software Update Finished	软件更新完成
+Remove selected Firmware	移除所选固件
+Use Default Firmware Location	使用默认固件路径
+Use latest available version	使用最新可用版本
+Use Default Reference Location	使用默认参考路径
+Reference Location	参考路径
+Apply proxy settings	应用代理设置
+Generate CSV pinout text file	生成 CSV 引脚文本文件
+Save As CSV File	另存为 CSV 文件
+Save Config File	保存配置文件
+Edit Config Files	编辑配置文件
+Enable IPs from Pinout	从引脚图启用外设
+List Pinout Compatible MCUs	列出引脚兼容的 MCU
+Search Pinout Compatible	搜索引脚兼容型号
+Add Toolchain	添加工具链
+Add new IDE	添加新 IDE
+Add Queue	添加队列
+Add Step	添加步骤
+File System	文件系统
+File Manager	文件管理器
+External Memory Loader	外部存储器加载器
+Maximum output speed	最大输出速度
+Calculation Precision	计算精度
+Selected Templates	已选模板
+Select your templates	选择模板
+Choose Template Folder	选择模板文件夹
+STM32CubeProgrammer Path	STM32CubeProgrammer 路径
+Python Machine Path	Python 解释器路径
+Default Group	默认分组
+Run test	运行测试
+Start process	启动进程
+Select COM	选择串口 (COM)
+Port Com Is Available	串口可用
+This Port Com Is Not Available	该串口不可用
+This Port Com Is Not Responding	该串口无响应
+User Cancel Download	用户取消下载
+Please cancel download	请取消下载
+Import Error	导入错误
+Install Error	安装错误
+Error in Project Generation	生成工程时出错
+Error validating configuration	校验配置时出错
+Generate Report Error	生成报告出错
+Not Defined	未定义
+Not yet available	暂不可用
+No access	无访问权限
+None: custom mode	无：自定义模式
+Global lock : ON	全局锁定：开
+Global lock : OFF	全局锁定：关
+CMSIS Driver	CMSIS 驱动
+OpenSTLinux Settings	OpenSTLinux 设置
+LPBAM Settings	LPBAM 设置
+RIF Configuration	RIF 配置
