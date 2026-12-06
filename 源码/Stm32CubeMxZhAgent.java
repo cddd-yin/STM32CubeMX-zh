@@ -94,7 +94,14 @@ public final class Stm32CubeMxZhAgent {
         try {
             r = new BufferedReader(new InputStreamReader(new FileInputStream(f), StandardCharsets.UTF_8));
             String line;
+            boolean firstLine = true;
             while ((line = r.readLine()) != null) {
+                if (firstLine) {
+                    firstLine = false;
+                    if (!line.isEmpty() && line.charAt(0) == '\uFEFF') {
+                        line = line.substring(1);
+                    }
+                }
                 if (line.isEmpty() || line.charAt(0) == '#') { continue; }
                 int tab = line.indexOf('\t');
                 if (tab <= 0) { continue; }
@@ -130,13 +137,17 @@ public final class Stm32CubeMxZhAgent {
             return trHtml(s);
         }
         int n = t.length();
-        // 去掉结尾的冒号/省略号后重试（保留原结尾符号）
+        // 去掉结尾的冒号/省略号后重试（兼容 "Name :" 这类法式空格，保留原结尾符号；空译文保持原文不删字）
         if (n > 3 && (t.endsWith(":") || t.endsWith("..."))) {
-            String core = t.endsWith("...") ? t.substring(0, n - 3) : t.substring(0, n - 1);
+            int cut = t.endsWith("...") ? n - 3 : n - 1;
+            String coreRaw = t.substring(0, cut);
+            String core = coreRaw.trim();
             String tail = t.substring(core.length());
-            v = DICT.get(core);
-            if (v == null) { v = DICT_TRIMMED.get(core); }
-            if (v != null) { return v + tail; }
+            if (!core.isEmpty()) {
+                v = DICT.get(core);
+                if (v == null) { v = DICT_TRIMMED.get(core); }
+                if (v != null && !v.isEmpty()) { return v + tail; }
+            }
         }
         return s;
     }
@@ -172,7 +183,7 @@ public final class Stm32CubeMxZhAgent {
         if (t.isEmpty()) { return s; }
         v = DICT.get(t);
         if (v == null) { v = DICT_TRIMMED.get(t); }
-        if (v != null) {
+        if (v != null && !v.isEmpty()) {
             int a = s.indexOf(t);
             return s.substring(0, a) + v + s.substring(a + t.length());
         }
