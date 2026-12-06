@@ -283,3 +283,147 @@ Start	启动
 Stop	停止
 Pause	暂停
 Resume	恢复
+
+# ===== 工程管理与代码生成 =====
+Open Project	打开工程
+Load Project	加载工程
+Save Project As	工程另存为
+Compare Projects	对比工程
+Imported Project	已导入工程
+Import Project Settings	导入工程设置
+Project not saved	工程尚未保存
+New Project from Cross Selector	从交叉选型新建工程
+Project Structure	工程结构
+Application Structure	应用结构
+Project Manager Settings	工程管理器设置
+Advanced Settings	高级设置
+Linker Settings	链接器设置
+Template Settings	模板设置
+Toolchain Settings	工具链设置
+Toolchains Settings	工具链设置
+Startup Settings	启动设置
+Code Generation Settings	代码生成设置
+Code generator	代码生成器
+Generated files	已生成文件
+Before Code Generation	代码生成前
+After Code Generation	代码生成后
+Warning: Code Generation	警告：代码生成
+Warning: Project Structure	警告：工程结构
+Warning: Save Project As	警告：工程另存为
+Minimum Stack Size	最小栈大小
+Minimum Heap Size	最小堆大小
+Optimize Speed	速度优先优化
+Optimize Size	体积优先优化
+Generate Under Root	在根目录下生成
+VS Code Compatible	兼容 VS Code
+Driver Selector	驱动选择器
+Do Not Generate Function Call	不生成函数调用
+Open Folder	打开文件夹
+Source Folder	源码文件夹
+Destination Folder	目标文件夹
+Project Folder	工程文件夹
+Repository Folder	仓库文件夹
+Toolchain Folder Location	工具链目录位置
+Config Files Location	配置文件位置
+Use default location	使用默认位置
+Use Default Path	使用默认路径
+
+# ===== 报告与导出 =====
+Generate Project Report	生成工程报告
+Generate Project Reports	生成工程报告
+Generate PDF Report	生成 PDF 报告
+Generate Text Report	生成文本报告
+PDF Report	PDF 报告
+Configuration Report	配置报告
+Export to Excel	导出到 Excel
+Choose Report name	选择报告名称
+
+# ===== 引脚、时钟与外设配置 =====
+Pinout Configuration	引脚布局配置
+Pins Configuration	引脚配置
+Clear Pinouts	清除引脚布局
+Clear Single Mapped Signals	清除单映射信号
+Reset the pinout configuration	重置引脚布局配置
+Pin Name	引脚名称
+Pin Nb	引脚编号
+Pin Locking	引脚锁定
+Pin Stacking	引脚堆叠
+Pin reservation	引脚保留
+Signal Pinning	信号固定
+Number of GPIOs	GPIO 数量
+Set unused GPIOs	设置未用 GPIO
+Reset used GPIOs	重置已用 GPIO
+Peripheral Instance Name	外设实例名称
+Find Peripheral	查找外设
+Manage interrupts	管理中断
+Disable All Modes	禁用全部模式
+Show Advanced Parameters	显示高级参数
+Default Configuration	默认配置
+resolve clock issues	解决时钟问题
+Expand all categories	展开全部分类
+Reset to alphabetical order	按字母顺序重置
+Rotate clockwise	顺时针旋转
+Rotate counter clockwise	逆时针旋转
+
+# ===== 选型筛选与搜索 =====
+MCUs Filters	MCU 筛选条件
+Reset all filters	重置全部筛选
+Without filters	无筛选条件
+Search Options	搜索选项
+Please enter a string to search	请输入搜索内容
+Restore Default Settings	恢复默认设置
+Extension Board	扩展板
+Board Part	开发板型号
+Board Extension	开发板扩展
+Board Component	开发板元件
+
+# ===== 固件包、更新与代理 =====
+Mcu and Firmware Package	MCU 与固件包
+Local Firmware	本地固件
+No Firmware Available	无可用固件
+Firmware Repository	固件仓库
+Firmware area size	固件区大小
+Firmware image generation	固件镜像生成
+STM32Cube Updater	STM32Cube 更新程序
+Updater Settings	更新程序设置
+Check and Update Settings	检查与更新设置
+Cancel Update	取消更新
+Data Auto-Refresh	数据自动刷新
+Disable Auto Refresh	禁用自动刷新
+Select a STM32Cube Package File	选择 STM32Cube 软件包文件
+Checking license	正在检查许可证
+Connection settings	连接设置
+Connection Parameters	连接参数
+Proxy Server Type	代理服务器类型
+Proxy HTTP	HTTP 代理
+No Proxy	不使用代理
+Using System Proxy	使用系统代理
+Using No Proxy	不使用代理
+Use System Proxy Parameters	使用系统代理参数
+
+# ===== 功耗计算与安全内存区 =====
+Average Consumption	平均功耗
+Peak Consumption	峰值功耗
+Power Level	功耗等级
+Low Power Mode	低功耗模式
+High Power Mode	高功耗模式
+Standard Mode	标准模式
+Go to Extended Mode	切换到扩展模式
+Back to Standard Mode	返回标准模式
+Sequence Generator	序列生成器
+Sequence Configuration	序列配置
+Edit Step	编辑步骤
+Up step	上移步骤
+Down step	下移步骤
+Start address	起始地址
+End address	结束地址
+Start Address Offset	起始地址偏移
+Region size	区域大小
+Region name	区域名称
+Memory Region	内存区域
+Memory regions configuration	内存区域配置
+Only Secure	仅安全区
+Only Non Secure	仅非安全区
+Dual Core Boot Mode	双核启动模式
+Boot Path Selection	启动路径选择
+Debug Authentication	调试认证
